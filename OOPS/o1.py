@@ -1,4 +1,4 @@
-# class student:
+
 #     roll = 10
 #     name = "Not given"
 #     marks = 10.10
